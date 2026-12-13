@@ -1,5 +1,7 @@
 # Moviepedia
 
+**Live:** https://moviepedia-zeta.vercel.app
+
 Katalog film & serial TV berbahasa Indonesia, dibangun dengan Next.js 16 (App Router) dan data dari [TMDB](https://www.themoviedb.org/). Cari judul, jelajahi berdasarkan genre/tahun/rating, simpan watchlist, dan tonton **trailer resmi** dari YouTube.
 
 > Moviepedia tidak menghosting video film/serial. Yang tersedia hanya metadata katalog dan embed trailer resmi (YouTube).
